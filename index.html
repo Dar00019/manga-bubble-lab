@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manga Bubble Lab — Облачки и реплики для манги и комиксов</title>
+  <style>
+    :root {
+      --bg: #121316;
+      --card: #1b1d22;
+      --text: #f2f4f8;
+      --muted: #a4abb8;
+      --accent: #6c8cff;
+      --accent-hover: #5879f2;
+      --border: #2c303a;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px;
+      margin-bottom: 28px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: rgba(108, 140, 255, 0.14);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: 32px;
+      line-height: 1.2;
+    }
+
+    p {
+      margin: 0 0 16px;
+      color: var(--muted);
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 12px 20px;
+      border-radius: 10px;
+      transition: background 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      margin-bottom: 28px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 20px;
+    }
+
+    ul, ol {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    code {
+      background: rgba(255, 255, 255, 0.07);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--text);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <span class="badge">Desktop Tool • Windows</span>
+      <h1>Manga Bubble Lab</h1>
+      <p>
+        Инструмент для создания облачков реплик и оформления диалогов для манги и комиксов
+        с предпросмотром, аккуратной обводкой и экспортом в SVG.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://ВАША_ССЫЛКА_НА_ПОКУПКУ" target="_blank" rel="noopener">
+          Купить PRO-ключ
+        </a>
+        <a class="btn btn-secondary" href="https://ВАША_ССЫЛКА_НА_РЕЛИЗ" target="_blank" rel="noopener">
+          Скачать бесплатную версию
+        </a>
+      </div>
+    </section>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Бесплатная версия</h2>
+        <ul>
+          <li>Базовые формы облачков и настройка размеров</li>
+          <li>Обычный экспорт и знакомство с рабочим процессом</li>
+          <li>Подходит для теста и базовых задач</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>PRO-лицензия</h2>
+        <ul>
+          <li>Расширенные параметры обводки и стилизации</li>
+          <li>Полноценный рабочий набор для регулярной работы</li>
+          <li>Поддержка развития проекта</li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="card" style="margin-bottom: 28px;">
+      <h2>Как купить и активировать ключ</h2>
+      <ol>
+        <li>Нажмите <strong>«Купить PRO-ключ»</strong> и оформите лицензию на странице покупки.</li>
+        <li>Получите ключ активации формата <code>MBL-XXXXXXXX-XXXXXXXX</code>.</li>
+        <li>Откройте <strong>Manga Bubble Lab</strong>, нажмите <strong>PRO</strong>, вставьте ключ и подтвердите активацию.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>Как выложить эту страницу на GitHub без исходников</h2>
+      <ol>
+        <li>Создайте новый пустой публичный репозиторий (например, <code>manga-bubble-lab-page</code>) — исходный код приложения туда не кладите.</li>
+        <li>Загрузите в него только этот файл <code>index.html</code> (и при желании скриншоты).</li>
+        <li>В настройках репозитория откройте <strong>Settings -> Pages</strong>, выберите ветку <code>main</code> и папку <code>/(root)</code> — GitHub выдаст публичную ссылку вида <code>https://ВАШ_НИК.github.io/manga-bubble-lab-page/</code>.</li>
+      </ol>
+    </section>
+  </div>
+</body>
+</html>
