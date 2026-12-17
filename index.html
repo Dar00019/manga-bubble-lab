@@ -28,7 +28,7 @@
     }
 
     .container {
-      max-width: 860px;
+      max-width: 900px;
       margin: 0 auto;
       padding: 48px 20px 72px;
     }
@@ -110,6 +110,11 @@
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 24px;
+      margin-bottom: 24px;
+    }
+
+    .grid .card {
+      margin-bottom: 0;
     }
 
     h2 {
@@ -133,6 +138,33 @@
       border-radius: 6px;
       color: var(--text);
     }
+
+    .shots {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px;
+      margin-top: 12px;
+    }
+
+    .shots figure {
+      margin: 0;
+      background: #14161a;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .shots img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .shots figcaption {
+      padding: 10px 14px;
+      font-size: 13px;
+      color: var(--muted);
+    }
   </style>
 </head>
 <body>
@@ -141,16 +173,26 @@
       <span class="badge">Desktop Tool • Windows</span>
       <h1>Manga Bubble Lab</h1>
       <p>
-        Инструмент для создания облачков реплик и оформления диалогов для манги и комиксов
-        с предпросмотром, аккуратной обводкой и экспортом в SVG.
+        Инструмент для создания диалоговых облачков для манги и комиксов
+        с предпросмотром, обводкой и экспортом в PNG и SVG.
       </p>
       <div class="actions">
-        <a class="btn btn-primary" href="https://ВАША_ССЫЛКА_НА_ПОКУПКУ" target="_blank" rel="noopener">
+        <a class="btn btn-primary" href="ССЫЛКА_НА_ПОКУПКУ" target="_blank" rel="noopener">
           Купить PRO-ключ
         </a>
-        <a class="btn btn-secondary" href="https://ВАША_ССЫЛКА_НА_РЕЛИЗ" target="_blank" rel="noopener">
-          Скачать бесплатную версию
+        <a class="btn btn-secondary" href="ССЫЛКА_НА_РЕЛИЗ" target="_blank" rel="noopener">
+          Скачать (.exe / релиз)
         </a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Скриншоты</h2>
+      <div class="shots">
+        <figure>
+          <img src="main-window.png" alt="Интерфейс редактора облачков Manga Bubble Lab" />
+          <figcaption>Рабочее окно и настройка облачка</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -159,8 +201,8 @@
         <h2>Бесплатная версия</h2>
         <ul>
           <li>Базовые формы облачков и настройка размеров</li>
-          <li>Обычный экспорт и знакомство с рабочим процессом</li>
-          <li>Подходит для теста и базовых задач</li>
+          <li>Знакомство с интерфейсом и базовый экспорт</li>
+          <li>Подходит для проверки рабочего процесса</li>
         </ul>
       </section>
 
@@ -168,17 +210,17 @@
         <h2>PRO-лицензия</h2>
         <ul>
           <li>Расширенные параметры обводки и стилизации</li>
-          <li>Полноценный рабочий набор для регулярной работы</li>
+          <li>Полный рабочий набор для регулярных страниц</li>
           <li>Поддержка развития проекта</li>
         </ul>
       </section>
     </div>
 
-    <section class="card" style="margin-bottom: 28px;">
+    <section class="card" style="margin-top: 24px;">
       <h2>Как купить и активировать ключ</h2>
       <ol>
-        <li>Нажмите <strong>«Купить PRO-ключ»</strong> и оформите лицензию на странице покупки.</li>
-        <li>Получите ключ активации формата <code>MBL-XXXXXXXX-XXXXXXXX</code>.</li>
+        <li>Нажмите <strong>«Купить PRO-ключ»</strong> и перейдите на страницу покупки/связи.</li>
+        <li>После оформления получите ключ активации формата <code>MBL-XXXXXXXX-XXXXXXXX</code>.</li>
         <li>Откройте <strong>Manga Bubble Lab</strong>, нажмите <strong>PRO</strong>, вставьте ключ и подтвердите активацию.</li>
       </ol>
     </section>
