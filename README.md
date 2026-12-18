@@ -1,4 +1,9 @@
-# <img src="bubble.png" alt="" width="36" height="36" align="center"> Manga Bubbles Lab
+<div align="left">
+  <h1>
+    <img src="bubble.png" alt="" width="36" height="36" style="vertical-align: middle; margin-right: 8px;">
+    Manga Bubbles Lab
+  </h1>
+</div>
 
 Генератор диалоговых облачков для манги и комиксов. С его помощью можно в несколько кликов создавать облачка различной формы, что может пригодиться в работе художникам-комиксистам.
 
